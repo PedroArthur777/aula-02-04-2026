@@ -1,3 +1,11 @@
 https://github.com/PedroArthur777/aula-02-04-2026
+
 git clone https://github.com/PedroArthur777/aula-02-04-2026
+
  git status  
+
+git add .
+
+git commit -m "alterando arquivo texto
+
+git push
